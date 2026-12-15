@@ -1,0 +1,12 @@
+{
+  "configuration": "d_model=256",
+  "setting": {
+    "blocks": 2,
+    "d_model": 256,
+    "heads": 2
+  },
+  "best_epoch": 60,
+  "greedy_validation_wer": 0.36666666666666664,
+  "decoder": "GRID beam",
+  "final_validation_wer": 0.2989583333333333
+}

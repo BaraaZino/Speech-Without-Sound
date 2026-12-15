@@ -1,0 +1,8 @@
+data/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+runs/
+report/figures/
+.DS_Store
+catboost_info/
