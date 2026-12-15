@@ -33,7 +33,7 @@ python -m pip install -r requirements.txt
 python predict.py path/to/clip.mpg
 ```
 
-Use an original 75-frame GRID clip with the dataset's framing. The CPU command loads [the trained Transformer](checkpoints/best_transformer.pt) and prints a **greedy** transcript. It needs no labels. The reported score uses the notebook's beam search, which learns the vocabulary for each word position from training alignments.
+Use an original 74- or 75-frame GRID clip with the dataset's framing. The CPU command loads [the trained Transformer](checkpoints/best_transformer.pt) and prints a **greedy** transcript. It needs no labels. The reported score uses the notebook's beam search, which learns the vocabulary for each word position from training alignments.
 
 ## Reproduce the comparison
 

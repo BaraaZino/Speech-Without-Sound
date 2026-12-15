@@ -75,7 +75,10 @@ class VideoTransformer(nn.Module):
             features = block(features, padding)
         return self.classifier(features)
 
+
 def read_video(video_file):
+    if not Path(video_file).is_file():
+        raise FileNotFoundError(f"Video file not found: {video_file}")
     video = cv2.VideoCapture(str(video_file))
     frames = []
     success, frame = video.read()
@@ -90,8 +93,8 @@ def read_video(video_file):
         success, frame = video.read()
 
     video.release()
-    if len(frames) != 75:
-        raise ValueError("Expected a readable 75-frame GRID clip")
+    if len(frames) not in (74, 75):
+        raise ValueError("Expected a readable GRID clip with 74 or 75 frames")
     return torch.stack([torch.from_numpy(frame) for frame in frames])
 
 
